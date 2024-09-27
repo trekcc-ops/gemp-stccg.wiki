@@ -14,7 +14,7 @@ Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up 
 
 Your seed deck contains the cards you will use <i>before</i> the first turn. Your seed deck will probably include Dilemmas and Facilities, and might include Artifacts, Doorways, and other cards that state they may be seeded. You may include as many copies of each card as you like, as long as the total size of your seed deck is <i>no larger</i> than 30 cards.
 
-> Seed deck is represented by SubDeck.SEED_DECK. Seed deck size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
+> Seed deck is represented by SubDeck.SEED_DECK. Maximum seed deck size is a format-specific parameter (see maximumSeedDeckSize in stccgformats.hjson). The size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
 
 > RULES QUESTION: This item doesn't explicitly put limits on the types of cards you can include in a seed deck. Given that it is legal to mis-seed cards under a mission as a bluff, my guess is that any card is legal to include in the seed deck.
 
@@ -56,14 +56,32 @@ The Dilemma Seed Limit rule does not apply under Open Rules. Open-format decks m
 
 ### Mission Pile (3.1.1)
 
+Your mission pile must include exactly 6 missions. Each of your missions must be at a different location. For example, Study Rare Phenomenon and Attack at Rare Phenomenon have the same location ("Compression anomaly"). Therefore, you cannot use both in your deck.
+
+#### Exception: Universal Missions
+
+If a mission has the ❖ universal symbol, like Analyze Radiation, you may include multiple copies.
+
+> Mission pile is represented by SubDeck.MISSIONS. Mission pile requirements are enforced in GameFormat.validateMissionsPile(), which is called as part of the deck validation process.
+
 ### Site Pile (3.1.2)
+
+> TODO: Sites not yet implemented
 
 ## Draw Deck (3.2)
 
+Your draw deck may be of any size, as long as it contains at least 30 cards. You may put any card in your draw deck, except Tactic, Tribble, Trouble, and Q-Icon cards. However, you should avoid cards that must be seeded rather than played, such as Dilemmas and Artifacts, since you will normally have no way of using them if stocked in your draw deck. You may include as many copies of each card as you like.
+
+> Draw deck is represented by SubDeck.DRAW_DECK. Minimum draw deck size is a format-specific parameter (see minimumDrawDeckSize in stccgformats.hjson). The size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
+
 #### Tip: There Is No Card Limit (3.2.0.1)
+
+> Nothing to implement
 
 ## Side Decks (3.3)
 
 #### Tip: Q's Tent & Dyson Sphere as Download Warehouses (3.3.0.1)
 
 #### Clarification: Side Deck Draws & Plays (3.3.0.2)
+
+> TODO: Side decks not yet implemented
