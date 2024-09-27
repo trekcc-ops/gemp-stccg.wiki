@@ -1,0 +1,69 @@
+# 3: BUILDING A DECK
+
+Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up to</i> 30 cards, plus a <i>draw deck</i> of <i>at least</i> 30 cards. Your seed deck consists of the cards you play during the game setup, while your draw deck consists of the cards you will play during the main game. You may also use any number of <i>side decks</i>, if you include the doorways to open them in your seed deck.
+
+> "Game deck" as a term is not used in the code. The term is never used meaningfully in the rules. The ST:CCG Gemp code has a SubDeck class that represents the various decks within the deck (draw deck, seed deck, side decks, etc.). Cards in a deck are assigned to a SubDeck through the deck builder interface. Valid deck contents are flushed out more in Rulebook 3.1 and 3.2.
+
+> TODO: Side decks not yet implemented
+
+### Borg Rule: Non-[Bor] Borg Cards in Your Deck (3.0.1)
+
+> TODO: Borg rules not yet implemented
+
+## Seed Deck (3.1)
+
+Your seed deck contains the cards you will use <i>before</i> the first turn. Your seed deck will probably include Dilemmas and Facilities, and might include Artifacts, Doorways, and other cards that state they may be seeded. You may include as many copies of each card as you like, as long as the total size of your seed deck is <i>no larger</i> than 30 cards.
+
+> Seed deck is represented by SubDeck.SEED_DECK. Seed deck size limit is enforced in GameFormat.validateDeck(). This is called by the deck builder interface whenever changes are made to the deck. It is also called by the hall when creating a new game or joining an existing table or tournament.
+
+> RULES QUESTION: This item doesn't explicitly put limits on the types of cards you can include in a seed deck. Given that it is legal to mis-seed cards under a mission as a bluff, my guess is that any card is legal to include in the seed deck.
+
+> TODO: May be helpful to add a warning in the deck builder interface when a card is included in the seed deck but can only be mis-seeded.
+
+#### Exception: Dilemma Seed Limit
+
+No more than two copies of any single card may be seeded under Missions during the seed phase.
+
+> RULES QUESTION: This doesn't seem to be a true statement. You can seed them, but if two copies have already been encountered, subsequent ones will be declared mis-seeds.
+
+> TODO: [MVP] Rules on declaring mis-seeds have not yet been implemented in the code
+
+Alongside your seed deck, you <i>must</i> bring a mission pile, and you <i>may</i> bring a site pile. These are separate from the seed deck, and they do not count toward its 30-card limit. (You may not include Missions or Sites in your 30-card seed deck.)
+
+> Mission pile is represented by SubDeck.MISSIONS. More specifics on its structure below in 3.1.1.
+
+> TODO: Site pile not yet implemented
+
+#### Clarifications: Unique Seed Cards (3.1.0.1)
+
+A seed card marked as "unique", such as Dead End, may technically be seeded more than once, but — like all unique cards — only one copy may be in play at any given time. If a second copy of the same card played by the same player is encountered, earned, or activated while the first is still in play, the second copy is immediately discarded.
+
+> TODO: Build this specific example as a test to make sure uniqueness rules cover it
+
+#### Tip: A Typical Seed Deck (3.1.0.2)
+
+> Nothing to implement
+
+#### Open Rules: No Dilemma Seed Limit (3.1.0.3)
+
+The Dilemma Seed Limit rule does not apply under Open Rules. Open-format decks may seed any number of copies of the same dilemma.
+
+> TODO: Open rules not yet implemented
+
+#### Tip: Sites Without a Nor (3.1.0.4)
+
+> Nothing to implement
+
+### Mission Pile (3.1.1)
+
+### Site Pile (3.1.2)
+
+## Draw Deck (3.2)
+
+#### Tip: There Is No Card Limit (3.2.0.1)
+
+## Side Decks (3.3)
+
+#### Tip: Q's Tent & Dyson Sphere as Download Warehouses (3.3.0.1)
+
+#### Clarification: Side Deck Draws & Plays (3.3.0.2)
