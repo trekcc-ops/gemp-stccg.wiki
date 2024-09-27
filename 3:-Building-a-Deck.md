@@ -4,7 +4,7 @@ Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up 
 
 > "Game deck" as a term is not used in the code. The term is never used meaningfully in the rules. The ST:CCG Gemp code has a SubDeck class that represents the various decks within the deck (draw deck, seed deck, side decks, etc.). Cards in a deck are assigned to a SubDeck through the deck builder interface. Valid deck contents are flushed out more in Rulebook 3.1 and 3.2.
 
-> TODO: Side decks not yet implemented
+> [TODO: Implement side decks](../../issues/21)
 
 ### Borg Rule: Non-[Bor] Borg Cards in Your Deck (3.0.1)
 
