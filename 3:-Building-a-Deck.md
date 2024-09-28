@@ -84,4 +84,4 @@ Your draw deck may be of any size, as long as it contains at least 30 cards. You
 
 #### Clarification: Side Deck Draws & Plays (3.3.0.2)
 
-> TODO: Side decks not yet implemented
+> [TODO: Implement side decks](../issues/21)
