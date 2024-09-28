@@ -1,0 +1,1 @@
+Welcome to the gemp-stccg wiki. Currently this wiki includes documentation on how the code connects to 1E rules.
