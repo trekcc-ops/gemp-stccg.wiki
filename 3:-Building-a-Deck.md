@@ -85,3 +85,38 @@ Your draw deck may be of any size, as long as it contains at least 30 cards. You
 #### Clarification: Side Deck Draws & Plays (3.3.0.2)
 
 > [TODO: Implement side decks](../issues/21)
+
+# 4: THE SEED PHASES
+
+The Star Trek CCG begins with four seed phases, in which players establish the universe, followed by the play phase, in which players take alternating turns until one player wins.
+
+The seed phases use your seed deck to "set the stage" for your adventure. Don't confuse them with mere setup, though! Victory or defeat often hinges on decisions you make in the seed phases.
+
+There are four seed phases that must occur in sequence: the [doorway phase](https://www.trekcc.org/op/1e_rulebook/#DOORWAY%20PHASE), [mission phase](https://www.trekcc.org/op/1e_rulebook/#MISSION%20PHASE), [dilemma phase](https://www.trekcc.org/op/1e_rulebook/#DILEMMA%20PHASE), and the [facility phase](https://www.trekcc.org/op/1e_rulebook/#FACILITY%20PHASE). Doorways, Missions, Dilemmas, and Facilities must be seeded in the corresponding phase. Other cards that seed (like [Establish Landing Protocols](https://www.trekcc.org/1e/browsersearch.php?search=Establish%20Landing%20Protocols)) must seed during the Facility Phase.
+
+Seed a card by placing it face-up on the spaceline or table; it is now [in play](https://www.trekcc.org/op/1e_rulebook/#entering-play). However, cards seeded under a mission, and any card with a [HA] Hidden Agenda icon, always seed face-down. Face-down cards are not considered "in play" until encountered or activated. You do not have to announce the title of cards seeded face-down, but your opponent may count them, or require you to announce how many face-down cards you have seeded, whenever he or she chooses.
+
+A card with the [1E-AU] Alternate Universe icon may only be seeded if a card (such as [Alternate Universe Door](https://www.trekcc.org/1e/browsersearch.php?search=Alternate%20Universe%20Door); see sidebar) expressly allows you to seed [1E-AU] cards.
+
+Determine by any mutually agreeable method (often a coin toss) which player will be the starting player. The starting player will go first in each of the seed phases, and will have the first turn of the play phase. Then, shuffle any side decks you have and proceed to the first seed phase. The game has now begun.
+
+#### Tip: [AU] Cards (4.0.1)
+#### Clarification: Seed Phase Actions (4.0.2)
+## Doorway Phase (4.1)
+#### Open Rules: Alternating Seeds (4.1.0.1)
+## Mission Phase (4.2)
+#### Exception: Universal Missions May Multiply
+#### Clarifications: Ambiguities - Regions (4.2.0.1)
+#### Clarifications: Built-In Cards ("Mission II") (4.2.0.2)
+#### Clarifications: Shared Missions are Both Players' (4.2.0.3)
+## Dilemma Phase (4.3)
+#### Tip: Hurt Opponent, Help Yourself (4.3.0.1)
+#### Tip: Strategic Mis-seeds (4.3.0.2)
+#### Open Rules: Alternating, Again (4.3.0.3)
+## Facility Phase (4.4)
+#### Tip: Facilities are in Space by Default
+#### Clarifications: "Seed one (if playing)" (4.4.0.1)
+#### Tip: "Outposts" (4.4.0.2)
+#### Tip: Be Careful with Homeworlds (4.4.0.3)
+### Seeding Sites (4.4.1)
+### Starting the Game (4.4.2)
