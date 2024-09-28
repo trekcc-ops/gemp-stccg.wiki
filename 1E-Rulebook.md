@@ -1,3 +1,5 @@
+# 1: INTRODUCTION
+# 2: THE CARDS
 # 3: BUILDING A DECK
 
 Your Star Trek CCG ~~game~~ <i>deck</i> consists of a <i>seed deck</i> of <i>up to</i> 30 cards, plus a <i>draw deck</i> of <i>at least</i> 30 cards. Your seed deck consists of the cards you play during the game setup, while your draw deck consists of the cards you will play during the main game. You may also use any number of <i>side decks</i>, if you include the doorways to open them in your seed deck.
@@ -120,3 +122,12 @@ Determine by any mutually agreeable method (often a coin toss) which player will
 #### Tip: Be Careful with Homeworlds (4.4.0.3)
 ### Seeding Sites (4.4.1)
 ### Starting the Game (4.4.2)
+
+# 5: THE PLAY PHASE
+# 6: PLAYING A CARD
+# 7: EXECUTING ORDERS
+# 8: END OF TURN
+# 9: WINNING THE GAME
+# 10: LIFE IN SPACE
+# 11: STRANGE ENCOUNTERS
+# 12: MISCELLANEOUS RULES
