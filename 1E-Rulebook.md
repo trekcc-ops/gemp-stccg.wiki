@@ -1,4 +1,7 @@
 # 1: INTRODUCTION
+
+> Nothing to implement
+
 # 2: THE CARDS
 # 3: BUILDING A DECK
 
