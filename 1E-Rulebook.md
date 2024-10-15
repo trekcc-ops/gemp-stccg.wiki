@@ -97,13 +97,25 @@ The Star Trek CCG begins with four seed phases, in which players establish the u
 
 The seed phases use your seed deck to "set the stage" for your adventure. Don't confuse them with mere setup, though! Victory or defeat often hinges on decisions you make in the seed phases.
 
-There are four seed phases that must occur in sequence: the [doorway phase](https://www.trekcc.org/op/1e_rulebook/#DOORWAY%20PHASE), [mission phase](https://www.trekcc.org/op/1e_rulebook/#MISSION%20PHASE), [dilemma phase](https://www.trekcc.org/op/1e_rulebook/#DILEMMA%20PHASE), and the [facility phase](https://www.trekcc.org/op/1e_rulebook/#FACILITY%20PHASE). Doorways, Missions, Dilemmas, and Facilities must be seeded in the corresponding phase. Other cards that seed (like [Establish Landing Protocols](https://www.trekcc.org/1e/browsersearch.php?search=Establish%20Landing%20Protocols)) must seed during the Facility Phase.
+There are four seed phases that must occur in sequence: the doorway phase, mission phase, dilemma phase, and the facility phase. Doorways, Missions, Dilemmas, and Facilities must be seeded in the corresponding phase. Other cards that seed (like Establish Landing Protocols) must seed during the Facility Phase.
 
-Seed a card by placing it face-up on the spaceline or table; it is now [in play](https://www.trekcc.org/op/1e_rulebook/#entering-play). However, cards seeded under a mission, and any card with a [HA] Hidden Agenda icon, always seed face-down. Face-down cards are not considered "in play" until encountered or activated. You do not have to announce the title of cards seeded face-down, but your opponent may count them, or require you to announce how many face-down cards you have seeded, whenever he or she chooses.
+> The seed phases are defined by their GameProcess classes - ST1EDoorwaySeedPhaseProcess, ST1EMissionSeedPhaseProcess, etc. Cards to be seeded are placed in the player's hand. Strictly speaking this isn't their "hand" according to the rules, but since the "hand" doesn't exist until the play phase, there should be no conflicts here.
 
-A card with the [1E-AU] Alternate Universe icon may only be seeded if a card (such as [Alternate Universe Door](https://www.trekcc.org/1e/browsersearch.php?search=Alternate%20Universe%20Door); see sidebar) expressly allows you to seed [1E-AU] cards.
+> TODO: Dilemma seed phase not yet implemented
+
+> TODO: Cards that seed in different phases than allowed by the rules (Beware of Q, Spacedoor, The Search for Spares)
+
+Seed a card by placing it face-up on the spaceline or table; it is now in play. However, cards seeded under a mission, and any card with a [HA] Hidden Agenda icon, always seed face-down. Face-down cards are not considered "in play" until encountered or activated. You do not have to announce the title of cards seeded face-down, but your opponent may count them, or require you to announce how many face-down cards you have seeded, whenever he or she chooses.
+
+> TODO: Confirm that cards are appropriately considered "in play"
+
+A card with the Alternate Universe icon may only be seeded if a card (such as Alternate Universe Door) expressly allows you to seed AU cards.
+
+> TODO: Implement AU icon rules
 
 Determine by any mutually agreeable method (often a coin toss) which player will be the starting player. The starting player will go first in each of the seed phases, and will have the first turn of the play phase. Then, shuffle any side decks you have and proceed to the first seed phase. The game has now begun.
+
+> The first player is determined automatically during ST1EPlayerOrderProcess.
 
 #### Tip: [AU] Cards (4.0.1)
 #### Clarification: Seed Phase Actions (4.0.2)
